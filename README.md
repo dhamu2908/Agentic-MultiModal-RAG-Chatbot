@@ -327,18 +327,6 @@ This framework introduces:
 4. **Graph-based structural reasoning**: Layout graph for context expansion
 5. **Self-reflective re-retrieval**: Automatic quality improvement loops
 
-## 📝 Citation
-
-If you use this framework in your research, please cite:
-
-```bibtex
-@software{la_mmarag_2024,
-  title={LA-MMARAG: Layout-Aware Multimodal Agentic RAG Framework},
-  year={2024},
-  url={https://github.com/your-repo/la-mmarag}
-}
-```
-
 ## 📄 License
 
 MIT License
