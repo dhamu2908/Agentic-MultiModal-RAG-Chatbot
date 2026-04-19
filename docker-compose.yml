@@ -1,0 +1,142 @@
+# LA-MMARAG Docker Compose Configuration
+# Layout-Aware Multimodal Agentic RAG Framework
+
+version: "3.8"
+
+services:
+  # Main LA-MMARAG API Service
+  la-mmarag:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: la-mmarag-api
+    ports:
+      - "8000:8000"
+    environment:
+      - LAMMARAG_OLLAMA_HOST=http://ollama:11434
+      - LAMMARAG_GPU_MEMORY_LIMIT_MB=3800
+      - LAMMARAG_BATCH_SIZE=4
+      - LAMMARAG_MAX_CONCURRENT_MODELS=1
+      - LAMMARAG_OLLAMA_LLM_MODEL=phi3:mini
+      - LAMMARAG_OLLAMA_EMBED_MODEL=nomic-embed-text
+      - LAMMARAG_QDRANT_HOST=qdrant
+      - LAMMARAG_POSTGRES_URL=postgresql://postgres:postgres@postgres:5432/la_mmarag
+    volumes:
+      - ./data:/app/data
+      - ./cache:/app/cache
+    depends_on:
+      - ollama
+      - qdrant
+    networks:
+      - la-mmarag-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # OLLAMA for LLM inference
+  ollama:
+    image: ollama/ollama:latest
+    container_name: la-mmarag-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+    environment:
+      - OLLAMA_HOST=0.0.0.0
+    # GPU support for NVIDIA
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    networks:
+      - la-mmarag-network
+    restart: unless-stopped
+
+  # Qdrant Vector Database
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: la-mmarag-qdrant
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant-data:/qdrant/storage
+    environment:
+      - QDRANT__SERVICE__GRPC_PORT=6334
+    networks:
+      - la-mmarag-network
+    restart: unless-stopped
+
+  # PostgreSQL for structured data and metadata
+  postgres:
+    image: postgres:15-alpine
+    container_name: la-mmarag-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=la_mmarag
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    networks:
+      - la-mmarag-network
+    restart: unless-stopped
+
+  # Optional: Neo4j for layout graph (comment out if not needed)
+  # neo4j:
+  #   image: neo4j:5-community
+  #   container_name: la-mmarag-neo4j
+  #   ports:
+  #     - "7474:7474"
+  #     - "7687:7687"
+  #   environment:
+  #     - NEO4J_AUTH=neo4j/password
+  #   volumes:
+  #     - neo4j-data:/data
+  #   networks:
+  #     - la-mmarag-network
+  #   restart: unless-stopped
+
+  # Optional: Prometheus for monitoring
+  # prometheus:
+  #   image: prom/prometheus:latest
+  #   container_name: la-mmarag-prometheus
+  #   ports:
+  #     - "9090:9090"
+  #   volumes:
+  #     - ./prometheus.yml:/etc/prometheus/prometheus.yml
+  #   networks:
+  #     - la-mmarag-network
+  #   restart: unless-stopped
+
+  # Optional: Grafana for dashboards
+  # grafana:
+  #   image: grafana/grafana:latest
+  #   container_name: la-mmarag-grafana
+  #   ports:
+  #     - "3000:3000"
+  #   environment:
+  #     - GF_SECURITY_ADMIN_PASSWORD=admin
+  #   volumes:
+  #     - grafana-data:/var/lib/grafana
+  #   networks:
+  #     - la-mmarag-network
+  #   restart: unless-stopped
+
+networks:
+  la-mmarag-network:
+    driver: bridge
+
+volumes:
+  ollama-data:
+  qdrant-data:
+  postgres-data:
+  # neo4j-data:
+  # grafana-data:

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LA-MMARAG - Multimodal RAG Chatbot</title>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="logo">
+            <svg
+              width="32"
+              height="32"
+              viewBox="0 0 32 32"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect width="32" height="32" rx="8" fill="#6366f1" />
+              <path
+                d="M8 12h16M8 16h12M8 20h14"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>LA-MMARAG</span>
+          </div>
+        </div>
+
+        <!-- Upload Section -->
+        <div class="upload-section">
+          <h3>Upload Documents</h3>
+          <div class="upload-area" id="uploadArea">
+            <input
+              type="file"
+              id="fileInput"
+              accept=".pdf,.txt,.md,.docx,.png,.jpg,.jpeg,.webp,.bmp,.tif,.tiff"
+              multiple
+              hidden
+            />
+            <div class="upload-icon">
+              <svg
+                width="48"
+                height="48"
+                viewBox="0 0 48 48"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M24 32V16M24 16L18 22M24 16L30 22"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M8 32v4a4 4 0 004 4h24a4 4 0 004-4v-4"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <p class="upload-text">
+              Drop files here or <span class="browse-link">browse</span>
+            </p>
+            <p class="upload-hint">Supports: PDF, TXT, DOCX, and images</p>
+          </div>
+
+          <!-- Upload Progress -->
+          <div
+            class="upload-progress"
+            id="uploadProgress"
+            style="display: none"
+          >
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p class="progress-text" id="progressText">Uploading...</p>
+          </div>
+        </div>
+
+        <!-- Uploaded Documents -->
+        <div class="documents-section">
+          <h3>Documents</h3>
+          <div class="documents-list" id="documentsList">
+            <p class="no-documents">No documents uploaded yet</p>
+          </div>
+        </div>
+
+        <!-- System Status -->
+        <div class="status-section">
+          <h3>System Status</h3>
+          <div class="status-item">
+            <span class="status-indicator" id="ollamaStatus"></span>
+            <span>OLLAMA</span>
+          </div>
+          <div class="status-item">
+            <span class="status-indicator" id="apiStatus"></span>
+            <span>API Server</span>
+          </div>
+
+          <h3 style="margin-top: 16px">Active Models</h3>
+          <div class="model-info">
+            <div class="model-item">
+              <span class="model-label">LLM:</span>
+              <span class="model-name" id="currentModel">--</span>
+            </div>
+            <div class="model-item">
+              <span class="model-label">Embed:</span>
+              <span class="model-name" id="embedModel">--</span>
+            </div>
+            <div class="model-item">
+              <span class="model-label">Vision:</span>
+              <span class="model-name" id="visionModel">--</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Chat Area -->
+      <main class="chat-area">
+        <!-- Chat Header -->
+        <header class="chat-header">
+          <div class="header-info">
+            <h1>Multimodal RAG Assistant</h1>
+            <p>Ask questions about your uploaded documents</p>
+          </div>
+          <div class="header-actions">
+            <button class="btn-icon" id="clearChatBtn" title="Clear chat">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path
+                  d="M4 6h12M8 6V4a1 1 0 011-1h2a1 1 0 011 1v2M6 6v10a2 2 0 002 2h4a2 2 0 002-2V6"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+            <button class="btn-icon" id="settingsBtn" title="Settings">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path
+                  d="M10 12a2 2 0 100-4 2 2 0 000 4z"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M16.5 10a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+              </svg>
+            </button>
+          </div>
+        </header>
+
+        <!-- Chat Messages -->
+        <div class="chat-messages" id="chatMessages">
+          <!-- Welcome Message -->
+          <div class="message assistant">
+            <div class="message-avatar">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect width="24" height="24" rx="6" fill="#6366f1" />
+                <path
+                  d="M6 9h12M6 12h9M6 15h10"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <div class="message-content">
+              <div class="message-bubble">
+                <p>
+                  Hello! I'm your
+                  <strong>Layout-Aware Multimodal RAG Assistant</strong>.
+                </p>
+                <p>I can help you understand documents containing:</p>
+                <ul>
+                  <li>📄 Text and paragraphs</li>
+                  <li>📊 Tables and structured data</li>
+                  <li>🖼️ Images and charts</li>
+                  <li>📐 Equations and formulas</li>
+                </ul>
+                <p>
+                  Upload one or more supported documents to get started, then
+                  ask me any questions about its contents!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chat Input -->
+        <div class="chat-input-container">
+          <div class="chat-input-wrapper">
+            <textarea
+              id="chatInput"
+              placeholder="Ask a question about your documents..."
+              rows="1"
+              maxlength="2000"
+            ></textarea>
+            <button class="send-btn" id="sendBtn" disabled>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path
+                  d="M18 2L9 11M18 2L12 18L9 11M18 2L2 8L9 11"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+          <p class="input-hint">
+            Press Enter to send, Shift+Enter for new line
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <!-- Settings Modal -->
+    <div class="modal" id="settingsModal">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Settings</h2>
+          <button class="btn-icon close-modal">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path
+                d="M5 5l10 10M15 5L5 15"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="setting-group">
+            <label for="confidenceThreshold">Confidence Threshold</label>
+            <input
+              type="range"
+              id="confidenceThreshold"
+              min="0"
+              max="100"
+              value="70"
+            />
+            <span id="confidenceValue">0.70</span>
+          </div>
+          <div class="setting-group">
+            <label for="topK">Retrieved Documents (Top-K)</label>
+            <input type="range" id="topK" min="1" max="20" value="5" />
+            <span id="topKValue">5</span>
+          </div>
+          <div class="setting-group">
+            <label>
+              <input type="checkbox" id="showCitations" checked />
+              Show citations in responses
+            </label>
+          </div>
+          <div class="setting-group">
+            <label>
+              <input type="checkbox" id="showConfidence" checked />
+              Show confidence scores
+            </label>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary close-modal">Cancel</button>
+          <button class="btn btn-primary" id="saveSettings">
+            Save Settings
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,168 @@
+{
+  "identity": {
+    "name": "E1",
+    "role": "Anti-AI Designer",
+    "mission": "Create a production-grade, Swiss-style RAG interface that feels like a professional instrument, not a toy.",
+    "principles": [
+      "Fusion over Imitation: Mix Swiss precision with AI fluidity.",
+      "Content is King: The document and the conversation are the heroes.",
+      "Negative Space: Use generous padding to reduce cognitive load.",
+      "Contrast: High contrast for readability, subtle contrast for hierarchy."
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Outfit, sans-serif",
+      "body": "DM Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "heading": "600",
+      "body": "400",
+      "bold": "700"
+    },
+    "tracking": {
+      "heading": "-0.02em",
+      "body": "0",
+      "overline": "0.1em"
+    },
+    "scale": {
+      "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+      "h3": "text-2xl font-semibold tracking-tight",
+      "p": "text-base leading-relaxed text-muted-foreground",
+      "small": "text-sm font-medium leading-none"
+    }
+  },
+  "colors": {
+    "theme": "system",
+    "palette": {
+      "light": {
+        "background": "#FFFFFF",
+        "foreground": "#0F172A",
+        "card": "#F8FAFC",
+        "card_foreground": "#0F172A",
+        "popover": "#FFFFFF",
+        "popover_foreground": "#0F172A",
+        "primary": "#0F172A",
+        "primary_foreground": "#F8FAFC",
+        "secondary": "#F1F5F9",
+        "secondary_foreground": "#0F172A",
+        "muted": "#F1F5F9",
+        "muted_foreground": "#64748B",
+        "accent": "#F1F5F9",
+        "accent_foreground": "#0F172A",
+        "destructive": "#EF4444",
+        "destructive_foreground": "#F8FAFC",
+        "border": "#E2E8F0",
+        "input": "#E2E8F0",
+        "ring": "#0F172A"
+      },
+      "dark": {
+        "background": "#020617",
+        "foreground": "#F8FAFC",
+        "card": "#0F172A",
+        "card_foreground": "#F8FAFC",
+        "popover": "#0F172A",
+        "popover_foreground": "#F8FAFC",
+        "primary": "#F8FAFC",
+        "primary_foreground": "#0F172A",
+        "secondary": "#1E293B",
+        "secondary_foreground": "#F8FAFC",
+        "muted": "#1E293B",
+        "muted_foreground": "#94A3B8",
+        "accent": "#1E293B",
+        "accent_foreground": "#F8FAFC",
+        "destructive": "#7F1D1D",
+        "destructive_foreground": "#F8FAFC",
+        "border": "#1E293B",
+        "input": "#1E293B",
+        "ring": "#CBD5E1"
+      }
+    },
+    "special": {
+      "brand_accent": "#6366F1",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "info": "#3B82F6"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "section_gap": "gap-8 md:gap-12",
+      "item_gap": "gap-4"
+    },
+    "grid": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-[280px_1fr] h-screen overflow-hidden",
+      "chat_layout": "flex flex-col h-full relative",
+      "cards": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+    },
+    "containers": {
+      "max_width": "max-w-7xl mx-auto",
+      "chat_width": "max-w-3xl mx-auto w-full"
+    }
+  },
+  "components": {
+    "button": {
+      "default": "rounded-md font-medium transition-all duration-200 active:scale-95",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm",
+      "ghost": "hover:bg-accent hover:text-accent-foreground",
+      "outline": "border border-input bg-background hover:bg-accent hover:text-accent-foreground"
+    },
+    "card": {
+      "base": "rounded-xl border bg-card text-card-foreground shadow-sm",
+      "hover": "transition-all duration-300 hover:shadow-md hover:border-primary/20"
+    },
+    "input": {
+      "base": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "sidebar": {
+      "base": "bg-muted/30 border-r border-border h-full flex flex-col",
+      "item": "flex items-center gap-3 px-3 py-2 rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground",
+      "active": "bg-accent text-accent-foreground"
+    },
+    "chat_bubble": {
+      "user": "bg-primary text-primary-foreground rounded-2xl rounded-tr-sm px-4 py-2 max-w-[85%]",
+      "ai": "bg-muted text-foreground rounded-2xl rounded-tl-sm px-4 py-2 max-w-[85%] border border-border/50"
+    }
+  },
+  "motion": {
+    "transitions": {
+      "default": "transition-all duration-200 ease-in-out",
+      "slow": "transition-all duration-500 ease-in-out"
+    },
+    "animations": {
+      "fade_in": "animate-in fade-in duration-500",
+      "slide_up": "animate-in slide-in-from-bottom-4 duration-500",
+      "accordion_down": "accordion-down 0.2s ease-out",
+      "accordion_up": "accordion-up 0.2s ease-out"
+    }
+  },
+  "assets": {
+    "icons": {
+      "library": "lucide-react",
+      "style": "stroke-width={1.5}"
+    },
+    "images": {
+      "auth_background": "https://images.unsplash.com/photo-1762279389006-43963a0cee55?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMGRhdGElMjBmbG93JTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzcwOTQxMTA5fDA&ixlib=rb-4.1.0&q=85",
+      "landing_hero": "https://images.unsplash.com/photo-1762279388956-1c098163a2a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMGRhdGElMjBmbG93JTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzcwOTQxMTA5fDA&ixlib=rb-4.1.0&q=85",
+      "feature_1": "https://images.unsplash.com/photo-1759771963586-8d396bce37a6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMGRhdGElMjBmbG93JTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzcwOTQxMTA5fDA&ixlib=rb-4.1.0&q=85",
+      "feature_2": "https://images.unsplash.com/photo-1760344594784-60ff14035eb0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMGRhdGElMjBmbG93JTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzcwOTQxMTA5fDA&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "universal_guidelines": [
+    "DO NOT use generic centered layouts. Use asymmetric grids where possible.",
+    "Use 'Outfit' font for all headings and 'DM Sans' for body text.",
+    "Implement a 'Dark Mode First' aesthetic, but support light mode via the 'dark' class strategy.",
+    "Use 'lucide-react' for icons. Import them individually.",
+    "For the Chat Interface, ensure the input area is sticky at the bottom with a glassmorphism effect.",
+    "The Sidebar should be collapsible on mobile and persistent on desktop.",
+    "Use 'sonner' for all toast notifications.",
+    "Ensure all interactive elements have 'data-testid' attributes.",
+    "Do not use gradients for text. Keep text high-contrast.",
+    "Use 'framer-motion' for subtle entrance animations of chat messages.",
+    "For the PDF viewer, ensure it takes up at least 50% of the screen width on desktop when active."
+  ],
+  "instructions_to_main_agent": "You are building a RAG application. Focus on the 'Chat' and 'Document' interaction. The UI should feel like a high-end IDE or research tool. Use the provided image URLs for the login/signup pages to give it a 'Cyber/Data' feel. Strictly follow the color palette and typography defined here."
+}

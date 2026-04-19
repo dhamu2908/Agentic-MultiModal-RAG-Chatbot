@@ -1,0 +1,465 @@
+{
+  "aggregate": {
+    "evaluated": 30,
+    "skipped": 0,
+    "candidate_docs": 30,
+    "hit@1": 0.03333333333333333,
+    "hit@3": 0.06666666666666667,
+    "hit@5": 0.06666666666666667,
+    "mrr": 0.05,
+    "ndcg@5": 0.05436432511904858,
+    "avg_latency_ms": 59159.66691333257
+  },
+  "per_example": [
+    {
+      "sample_id": "val_5",
+      "question": "{'de': 'Was ist die Standortadresse von NSDA?', 'en': 'What the location address of NSDA?', 'es': '\u00bfCu\u00e1l es la direcci\u00f3n de ubicaci\u00f3n del NSDA?', 'fr': \"Quelle est l'adresse de la NSDA?\", 'it': \"Qual e' l'indirizzo della NSDA?\"}",
+      "relevant_document": "sample000001",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 1.0,
+      "hit@5": 1.0,
+      "rr": 0.5,
+      "ndcg@5": 0.6309297535714575,
+      "latency_ms": 94156.37169999536
+    },
+    {
+      "sample_id": "val_9",
+      "question": "{'de': 'Nach Budget Anfrage Zusammenfassung, was ist der Gesamtbetrag der anderen Ausgaben??', 'en': 'According to budget request summary what is total amount of other expenses??', 'es': 'De acuerdo con el resumen de solicitud de presupuesto \u00bfcu\u00e1l es la cantidad total de otros gastos??', 'fr': 'Selon le sommaire des demandes budg\u00e9taires, quel est le montant total des autres d\u00e9penses??', 'it': \"Secondo il riepilogo della richiesta di bilancio che cosa \u00e8 l'importo totale delle altre spese??\"}",
+      "relevant_document": "sample000002",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "hit@5": 1.0,
+      "rr": 1.0,
+      "ndcg@5": 1.0,
+      "latency_ms": 63475.99349997472
+    },
+    {
+      "sample_id": "val_10",
+      "question": "{'de': 'Wer ist \u201evorsitzend\" TRRF ALLGEMEINE SITZUNG (TEIL 1)?', 'en': 'Who is \u2018presiding\u2019 TRRF GENERAL SESSION (PART 1)?', 'es': '\u00bfQui\u00e9n \u2018preside\u2019 la SESI\u00d3N GENERAL DEL TRRF (PARTE 1)?', 'fr': 'Qui pr\u00e9side la session g\u00e9n\u00e9rale du TRRF (PARTIE 1)?', 'it': 'Chi sta prendendo in considerazione la SESSIONE GENERALE DI TRF (PARTE 1)?'}",
+      "relevant_document": "sample000003",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 62090.2444999665
+    },
+    {
+      "sample_id": "val_13",
+      "question": "{'de': 'Wie viele Nominierungskomiteesitzungen hat Y. C. Deveshwar besucht?', 'en': 'How many nomination committee meetings has Y. C. Deveshwar attended?', 'es': '\u00bfA cu\u00e1ntas reuniones del comit\u00e9 de nominaci\u00f3n ha asistido Y. C. Deveshwar?', 'fr': 'Combien de r\u00e9unions du comit\u00e9 de mise en candidature Y. C. Deveshwar a-t-il assist\u00e9?', 'it': 'Quante riunioni del comitato di nomina ha partecipato Y.C. Deveshwar?'}",
+      "relevant_document": "sample000004",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 71028.53550005239
+    },
+    {
+      "sample_id": "val_15",
+      "question": "{'de': 'Wie viele Nominierungskomiteesitzungen hat S. Banerjee besucht?', 'en': 'How many nomination committee meetings has S. Banerjee attended?', 'es': '\u00bfA cu\u00e1ntas reuniones del comit\u00e9 de nominaci\u00f3n ha asistido S. Banerjee?', 'fr': 'Combien de r\u00e9unions du comit\u00e9 de nomination a assist\u00e9 \u00e0 S. Banerjee?', 'it': 'Quante riunioni del comitato di nomina ha partecipato S. Banerjee?'}",
+      "relevant_document": "sample000005",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 59019.22479993664
+    },
+    {
+      "sample_id": "val_16",
+      "question": "{'de': 'Was ist das \"Nein der anwesenden Personen\" f\u00fcr die Sitzung des Nachhaltigkeitsausschusses am 5. April 2012?', 'en': \"What is the 'no. of persons present' for the sustainability committee meeting held on 5th April, 2012?\", 'es': \"\u00bfCu\u00e1l es el 'no. de personas presentes' para la reuni\u00f3n del comit\u00e9 de sostenibilidad celebrada el 5 de abril de 2012?\", 'fr': \"Quel est le \u00abnon des personnes pr\u00e9sentes\u00bb pour la r\u00e9union du comit\u00e9 de durabilit\u00e9 qui s'est tenue le 5 avril 2012?\", 'it': \"Qual \u00e8 il 'no. delle persone presenti' per la riunione del comitato per la sostenibilit\u00e0 tenutasi il 5 aprile 2012?\"}",
+      "relevant_document": "sample000006",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 56658.91040000133
+    },
+    {
+      "sample_id": "val_17",
+      "question": "{'de': 'Welche St\u00e4rke hat der Ausschuss f\u00fcr die Sitzung des Nachhaltigkeitsausschusses am 5. April 2012?', 'en': 'What is the committee strength for the sustainability committee meeting held on 5th April, 2012?', 'es': '\u00bfCu\u00e1l es la fuerza del comit\u00e9 para la reuni\u00f3n del comit\u00e9 de sostenibilidad celebrada el 5 de abril de 2012?', 'fr': \"Quelle est la force du comit\u00e9 pour la r\u00e9union du comit\u00e9 de durabilit\u00e9 qui s'est tenue le 5 avril 2012?\", 'it': 'Qual \u00e8 la forza del comitato per la riunione del comitato per la sostenibilit\u00e0 tenutasi il 5 aprile 2012?'}",
+      "relevant_document": "sample000007",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 55030.245000030845
+    },
+    {
+      "sample_id": "val_19",
+      "question": "{'de': 'Wie viele Sitzungen des Nachhaltigkeitsausschusses hat Y. C. Deveshwar besucht?', 'en': 'How many sustainability committee meetings has Y. C. Deveshwar attended?', 'es': '\u00bfA cu\u00e1ntas reuniones del comit\u00e9 de sostenibilidad ha asistido Y. C. Deveshwar?', 'fr': 'Combien de r\u00e9unions du comit\u00e9 de durabilit\u00e9 Y. C. Deveshwar a-t-il assist\u00e9?', 'it': 'Quante riunioni del comitato per la sostenibilit\u00e0 ha partecipato Y.C. Deveshwar?'}",
+      "relevant_document": "sample000008",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 66449.23499994911
+    },
+    {
+      "sample_id": "val_24",
+      "question": "{'de': 'Warum hat Taco Bells starke Verbraucherbasis abgenommen?', 'en': \"Why Taco Bell's strong consumer base decreased?\", 'es': '\u00bfPor qu\u00e9 disminuy\u00f3 la fuerte base de consumo de Taco Bell?', 'fr': 'Pourquoi la forte client\u00e8le de Taco Bell a-t-elle diminu\u00e9?', 'it': 'Perch\u00e9 la forte base di consumo di Taco Bell \u00e8 diminuita?'}",
+      "relevant_document": "sample000009",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 62959.7356999293
+    },
+    {
+      "sample_id": "val_25",
+      "question": "{'de': 'Wie hoch ist der Anteil der im Vorjahr eingef\u00fchrten Rohstoffe?', 'en': 'What is the % of raw material imported in the previous year?', 'es': '\u00bfCu\u00e1l es el porcentaje de materia prima importada el a\u00f1o anterior?', 'fr': \"Quel est le pourcentage de mati\u00e8res premi\u00e8res import\u00e9es au cours de l'ann\u00e9e pr\u00e9c\u00e9dente?\", 'it': \"Qual \u00e8 la percentuale di materie prime importate nell'anno precedente?\"}",
+      "relevant_document": "sample000010",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 52926.032199990004
+    },
+    {
+      "sample_id": "val_26",
+      "question": "{'de': 'Wie hoch ist der %-Wert des einheimischen Rohstoffs im laufenden Jahr?', 'en': 'What is the % value of indigenous raw material in the current year?', 'es': '\u00bfCu\u00e1l es el valor en % de la materia prima aut\u00f3ctona en el a\u00f1o en curso?', 'fr': \"Quelle est la valeur en % des mati\u00e8res premi\u00e8res indig\u00e8nes au cours de l'ann\u00e9e en cours?\", 'it': \"Qual \u00e8 il valore % delle materie prime indigene nell'anno in corso?\"}",
+      "relevant_document": "sample000011",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 55944.14280005731
+    },
+    {
+      "sample_id": "val_27",
+      "question": "{'de': 'Wie hoch ist der %-Wert des einheimischen Rohstoffs im Vorjahr?', 'en': 'What is the % value of indigenous raw material in the previous year?', 'es': '\u00bfCu\u00e1l es el valor en % de la materia prima aut\u00f3ctona en el a\u00f1o anterior?', 'fr': \"Quelle est la valeur en % des mati\u00e8res premi\u00e8res indig\u00e8nes de l'ann\u00e9e pr\u00e9c\u00e9dente?\", 'it': \"Qual \u00e8 il valore % delle materie prime indigene nell'anno precedente?\"}",
+      "relevant_document": "sample000012",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 56870.6609000219
+    },
+    {
+      "sample_id": "val_28",
+      "question": "{'de': 'Wie ist der Name des H\u00e4ndlers?', 'en': 'What is the name of the Dealer ?', 'es': '\u00bfCu\u00e1l es el nombre del Distribuidor?', 'fr': 'Quel est le nom du concessionnaire?', 'it': 'Qual \u00e8 il nome del Dealer?'}",
+      "relevant_document": "sample000013",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 53646.94770006463
+    },
+    {
+      "sample_id": "val_29",
+      "question": "{'de': 'Was ist die Seite, die in diesem Dokument nicht erw\u00e4hnt wird?', 'en': 'What is the page no mentioned in this document?', 'es': '\u00bfCu\u00e1l es la p\u00e1gina no mencionada en este documento?', 'fr': 'Quelle est la page non mentionn\u00e9e dans ce document?', 'it': 'Qual \u00e8 la pagina non menzionata in questo documento?'}",
+      "relevant_document": "sample000014",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 53671.221699914895
+    },
+    {
+      "sample_id": "val_30",
+      "question": "{'de': 'Wie hei\u00dft die Firma?', 'en': 'What is the name of the company?', 'es': '\u00bfCu\u00e1l es el nombre de la empresa?', 'fr': \"Quel est le nom de l'entreprise?\", 'it': \"Qual \u00e8 il nome dell'azienda?\"}",
+      "relevant_document": "sample000015",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 50023.080999962986
+    },
+    {
+      "sample_id": "val_31",
+      "question": "{'de': 'Wo ist das ITC Life Sciences and Technology Centre?', 'en': 'Where is the ITC Life Sciences and Technology Centre?', 'es': '\u00bfD\u00f3nde est\u00e1 el Centro de Ciencias y Tecnolog\u00eda de la Vida del ITC?', 'fr': \"O\u00f9 se trouve le Centre des sciences de la vie et de la technologie de l'ITC?\", 'it': \"Dov'\u00e8 l'ITC Life Sciences and Technology Centre?\"}",
+      "relevant_document": "sample000016",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 53354.18220004067
+    },
+    {
+      "sample_id": "val_32",
+      "question": "{'de': 'Wie viele Gras/Strohst\u00fccke findet man in den Kernproben?', 'en': 'How many grass/straw pieces of matter is found in the core samples ?', 'es': '\u00bfCu\u00e1ntos trozos de hierba/paja de materia se encuentran en las muestras del n\u00facleo?', 'fr': \"Combien de morceaux d'herbe ou de paille se trouve-t-on dans les \u00e9chantillons de carottes?\", 'it': 'Quanti pezzi di materia erba / paglia si trova nei campioni nucleo?'}",
+      "relevant_document": "sample000017",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 62051.85150005855
+    },
+    {
+      "sample_id": "val_33",
+      "question": "{'de': 'Wie viele Fugen/String-St\u00fccke von Materie finden sich in den Kernproben?', 'en': 'How many lint/string pieces of matter is found in the core samples ?', 'es': '\u00bfCu\u00e1ntas pelusas/cuerdas de materia se encuentran en las muestras del n\u00facleo?', 'fr': 'Combien de morceaux de lint/cha\u00eene de mati\u00e8re sont trouv\u00e9s dans les \u00e9chantillons de noyau?', 'it': 'Quanti pezzetti di lente/stringa di materia si trovano nei campioni del nucleo?'}",
+      "relevant_document": "sample000018",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 62344.74589989986
+    },
+    {
+      "sample_id": "val_35",
+      "question": "{'de': 'Was ist die Anzahl der Optionen, die von S. H. Khan gehalten werden?', 'en': 'What is the no. of options held by S. H. Khan?', 'es': '\u00bfCu\u00e1l es el n\u00famero de opciones que tiene S. H. Khan?', 'fr': \"Quel est le nombre d'options d\u00e9tenues par S. H. Khan?\", 'it': 'Qual \u00e8 il numero di opzioni detenute da S. H. Khan?'}",
+      "relevant_document": "sample000019",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 53594.38859997317
+    },
+    {
+      "sample_id": "val_36",
+      "question": "{'de': 'Wie hoch ist die Anzahl der Stammaktien von Y. C. Deveshwar?', 'en': 'What is the no. of Ordinary shares held by Y. C. Deveshwar?', 'es': '\u00bfCu\u00e1l es el n\u00famero de acciones ordinarias de Y. C. Deveshwar?', 'fr': \"Quel est le nombre d'actions ordinaires d\u00e9tenues par Y. C. Deveshwar?\", 'it': 'Qual \u00e8 il no. delle azioni ordinarie detenute da Y.C. Deveshwar?'}",
+      "relevant_document": "sample000020",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 62275.8284000447
+    },
+    {
+      "sample_id": "val_37",
+      "question": "{'de': 'Welchen Prozentsatz der Raucher empfinden es als notwendig, mehr Aufregung und Gef\u00fchl im Leben zu finden?', 'en': 'What percentage of smokers feel the need to find more excitement and sensation in life?', 'es': '\u00bfQu\u00e9 porcentaje de fumadores siente la necesidad de encontrar m\u00e1s emoci\u00f3n y sensaci\u00f3n en la vida?', 'fr': \"Quel pourcentage de fumeurs ressentent le besoin de trouver plus d'excitation et de sensation dans la vie?\", 'it': 'Quale percentuale di fumatori sente il bisogno di trovare pi\u00f9 eccitazione e sensazione nella vita?'}",
+      "relevant_document": "sample000021",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 56415.09010002483
+    },
+    {
+      "sample_id": "val_38",
+      "question": "{'de': 'Wie hoch ist die Anzahl der Stammaktien von N. Anand?', 'en': 'What is the no. of Ordinary shares held by N. Anand?', 'es': '\u00bfCu\u00e1l es el n\u00famero de acciones ordinarias de N. Anand?', 'fr': \"Quel est le nombre d'actions ordinaires d\u00e9tenues par N. Anand?\", 'it': 'Qual \u00e8 il n. delle azioni ordinarie detenute da N. Anand?'}",
+      "relevant_document": "sample000022",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 54144.97040002607
+    },
+    {
+      "sample_id": "val_39",
+      "question": "{'de': 'Welchen Prozentsatz von Nichtrauchern empfinden die Notwendigkeit, Romantik und Geheimnis f\u00fcr das moderne Leben wiederherzustellen?', 'en': 'What percentage of non-smokers feel the need to restore romance and mystery to modern life?', 'es': '\u00bfQu\u00e9 porcentaje de no fumadores siente la necesidad de restaurar el romance y el misterio a la vida moderna?', 'fr': 'Quel pourcentage de non-fumeurs ressentent le besoin de restaurer la romance et le myst\u00e8re dans la vie moderne?', 'it': 'Quale percentuale di non fumatori sente il bisogno di restituire romanticismo e mistero alla vita moderna?'}",
+      "relevant_document": "sample000023",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 58989.82000001706
+    },
+    {
+      "sample_id": "val_41",
+      "question": "{'de': 'Wie lautet der Titel des Dokuments?', 'en': 'What is the title of the document ?', 'es': '\u00bfCu\u00e1l es el t\u00edtulo del documento?', 'fr': 'Quel est le titre du document?', 'it': 'Qual \u00e8 il titolo del documento?'}",
+      "relevant_document": "sample000024",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 55231.177899986506
+    },
+    {
+      "sample_id": "val_42",
+      "question": "{'de': 'Welches Jahr wird oben auf der Seite erw\u00e4hnt?', 'en': 'What is the year mentioned at the top of the page?', 'es': '\u00bfQu\u00e9 a\u00f1o se menciona en la parte superior de la p\u00e1gina?', 'fr': \"Quelle est l'ann\u00e9e mentionn\u00e9e en haut de la page?\", 'it': \"Qual \u00e8 l'anno menzionato in cima alla pagina?\"}",
+      "relevant_document": "sample000025",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 56739.973000017926
+    },
+    {
+      "sample_id": "val_43",
+      "question": "{'de': \"Wie viele 'energetische und beliebte Marken' hat ITC geschaffen?\", 'en': \"How many 'energetic and popular brands' has ITC created?\", 'es': \"\u00bfCu\u00e1ntas'marcas energ\u00e9ticas y populares' ha creado el ITC?\", 'fr': \"Combien de \u00ab marques \u00e9nerg\u00e9tiques et populaires \u00bb l'ITC a-t-elle cr\u00e9\u00e9?\", 'it': \"Quante marche 'energetiche e popolari' ha creato ITC?\"}",
+      "relevant_document": "sample000026",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 65582.90769997984
+    },
+    {
+      "sample_id": "val_44",
+      "question": "{'de': 'Nennen Sie die 4 bedeutenden Personal Care Marken von ITC?', 'en': 'Name the 4 significant personal care brands of ITC?', 'es': '\u00bfNombrar las 4 marcas importantes de cuidado personal de ITC?', 'fr': \"Nommez les 4 marques importantes de soins personnels de l'ITC?\", 'it': 'Nominare i 4 marchi significativi di cura personale di ITC?'}",
+      "relevant_document": "sample000027",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 52081.053099944256
+    },
+    {
+      "sample_id": "val_45",
+      "question": "{'de': 'Was sind die 2 p\u00e4dagogischen/station\u00e4ren Marken von ITC?', 'en': 'What are the 2 educational/stationary brands of ITC?', 'es': '\u00bfCu\u00e1les son las 2 marcas educativas/estacionarias del ITC?', 'fr': \"Quelles sont les 2 marques \u00e9ducatives/stationnaires de l'ITC?\", 'it': 'Quali sono i 2 marchi educativi/stazionari di ITC?'}",
+      "relevant_document": "sample000028",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 61470.19780008122
+    },
+    {
+      "sample_id": "val_46",
+      "question": "{'de': 'Was sind die 2 Lifestyle & Bekleidung Marken von ITC?', 'en': 'What are the 2 lifestyle & apparel brands of ITC?', 'es': '\u00bfCu\u00e1les son las 2 marcas de estilo de vida y ropa de ITC?', 'fr': \"Quelles sont les 2 marques de mode de vie et de v\u00eatements de l'ITC?\", 'it': 'Quali sono i 2 marchi di lifestyle e abbigliamento di ITC?'}",
+      "relevant_document": "sample000029",
+      "ranked_documents": [
+        "sample000001",
+        "sample000002"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 56745.3806999838
+    },
+    {
+      "sample_id": "val_47",
+      "question": "{'de': 'Wie hei\u00dft die Marke ITC Agarbatti?', 'en': 'What is the name of the ITC Agarbatti brand?', 'es': '\u00bfCu\u00e1l es el nombre de la marca ITC Agarbatti?', 'fr': 'Quel est le nom de la marque ITC Agarbatti?', 'it': 'Qual \u00e8 il nome del marchio ITC Agarbatti?'}",
+      "relevant_document": "sample000030",
+      "ranked_documents": [
+        "sample000002",
+        "sample000001"
+      ],
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "rr": 0.0,
+      "ndcg@5": 0.0,
+      "latency_ms": 49817.85770005081
+    }
+  ]
+}

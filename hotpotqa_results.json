@@ -1,0 +1,1540 @@
+{
+  "aggregate": {
+    "evaluated": 50,
+    "skipped": 0,
+    "answer_em": 0.0,
+    "answer_f1": 0.04309007692827986,
+    "answer_prec": 0.025485760879988852,
+    "answer_recall": 0.4025,
+    "sp_precision": 0.32000000000000006,
+    "sp_recall": 0.77,
+    "sp_f1": 0.44857142857142884,
+    "sp_em": 0.02,
+    "joint_em": 0.0,
+    "joint_f1": 0.01013615079392175,
+    "rouge_l": 0.04309007692827986,
+    "faithfulness": 0.5835385940401266,
+    "avg_latency_ms": 22180.098027998465
+  },
+  "per_type": {
+    "bridge": {
+      "count": 36,
+      "answer_em": 0.0,
+      "answer_f1": 0.03710219741103263,
+      "sp_f1": 0.4206349206349207,
+      "joint_f1": 0.009628967291850182
+    },
+    "comparison": {
+      "count": 14,
+      "answer_em": 0.0,
+      "answer_f1": 0.05848748140120134,
+      "sp_f1": 0.5204081632653061,
+      "joint_f1": 0.011440336942105786
+    }
+  },
+  "per_example": [
+    {
+      "id": "5a8b57f25542995d1e6f1371",
+      "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+      "gold_answer": "yes",
+      "predicted_answer": "The provided documents do not contain information about whether Scott Derrickson and Ed Wood were of the same nationality.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Ed Wood",
+        "Scott Derrickson"
+      ],
+      "pred_titles": [
+        "Conrad Brooks",
+        "Doctor Strange (2016 film)",
+        "Ed Wood (film)",
+        "Scott Derrickson",
+        "Woodson, Arkansas"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.4117647058823529,
+      "confidence_score": 0.7,
+      "latency_ms": 23647.77920002234
+    },
+    {
+      "id": "5a8c7595554299585d9e36b6",
+      "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+      "gold_answer": "Chief of Protocol",
+      "predicted_answer": "The provided documents do not contain information about this topic.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Kiss and Tell (1945 film)",
+        "Shirley Temple"
+      ],
+      "pred_titles": [
+        "A Kiss for Corliss",
+        "Kiss and Tell (1945 film)",
+        "Lord High Treasurer",
+        "Secretary of State for Constitutional Affairs",
+        "Village accountant"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.2222222222222222,
+      "confidence_score": 0.7,
+      "latency_ms": 20246.454999985872
+    },
+    {
+      "id": "5a85ea095542994775f606a8",
+      "question": "What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",
+      "gold_answer": "Animorphs",
+      "predicted_answer": "The provided documents do not contain information about a science fantasy young adult series told in first person with a set of companion books narrating the stories of enslaved worlds and alien species.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Animorphs",
+        "The Hork-Bajir Chronicles"
+      ],
+      "pred_titles": [
+        "Animorphs",
+        "Left Behind: The Kids",
+        "Left Behind_ The Kids",
+        "List of Square Enix companion books",
+        "The Hork-Bajir Chronicles",
+        "Victoria Hanley"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.7142857142857143,
+      "confidence_score": 0.7,
+      "latency_ms": 23408.556200010935
+    },
+    {
+      "id": "5adbf0a255429947ff17385a",
+      "question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+      "gold_answer": "no",
+      "predicted_answer": "The provided documents do not contain information about whether the Laleli Mosque and Esma Sultan Mansion are located in the same neighborhood.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Esma Sultan Mansion",
+        "Laleli Mosque"
+      ],
+      "pred_titles": [
+        "Djama\u00e2 el Kebir",
+        "Esma Sultan",
+        "Esma Sultan Mansion",
+        "Laleli Mosque",
+        "Sultan Ahmed Mosque"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.47368421052631576,
+      "confidence_score": 0.7,
+      "latency_ms": 20548.4094999847
+    },
+    {
+      "id": "5a8e3ea95542995a26add48d",
+      "question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+      "gold_answer": "Greenwich Village, New York City",
+      "predicted_answer": "The provided documents do not contain information about the directors location.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Adriana Trigiani",
+        "Big Stone Gap (film)"
+      ],
+      "pred_titles": [
+        "Big Stone Gap (film)",
+        "Clinton, Minnesota",
+        "I Love NY (2015 film)",
+        "Just Another Romantic Wrestling Comedy",
+        "Nola (film)"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.1111111111111111,
+      "confidence_score": 0.7,
+      "latency_ms": 17490.064199984772
+    },
+    {
+      "id": "5abd94525542992ac4f382d2",
+      "question": "2014 S/S is the debut album of a South Korean boy group that was formed by who?",
+      "gold_answer": "YG Entertainment",
+      "predicted_answer": "The provided documents do not contain information about this topic.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "2014 S/S",
+        "Winner (band)"
+      ],
+      "pred_titles": [
+        "2014 S/S",
+        "2014 S_S",
+        "Madtown",
+        "SF9 (band)",
+        "Seventeen discography",
+        "Winner (band)"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.1111111111111111,
+      "confidence_score": 0.7,
+      "latency_ms": 8915.05809998489
+    },
+    {
+      "id": "5a85b2d95542997b5ce40028",
+      "question": "Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?",
+      "gold_answer": "Eenasul Fateh",
+      "predicted_answer": "Eenasul Fateh (Bengali:; born 3 April 1959), also known by his stage name Aladin, is a Bangladeshi-British cultural practitioner, magician, live artist and former international management consultant.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Eenasul Fateh",
+        "Management consulting"
+      ],
+      "pred_titles": [
+        "Criss Angel",
+        "ELDee",
+        "Eenasul Fateh",
+        "Management consulting",
+        "Method Man"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.14285714285714288,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.059701492537313446,
+      "rouge_l": 0.14285714285714288,
+      "faithfulness": 1.0,
+      "confidence_score": 0.7,
+      "latency_ms": 18462.13950001402
+    },
+    {
+      "id": "5a87ab905542996e4f3088c1",
+      "question": "The arena where the Lewiston Maineiacs played their home games can seat how many people?",
+      "gold_answer": "3,677 seated",
+      "predicted_answer": "The provided documents do not contain information about the exact seating capacity of the arena where the Lewiston Maineiacs played their home games.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Androscoggin Bank Colis\u00e9e",
+        "Lewiston Maineiacs"
+      ],
+      "pred_titles": [
+        "Billings Bulls",
+        "Case Gym",
+        "Dwyer Arena",
+        "Lewiston Maineiacs",
+        "Robins Center"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.6842105263157895,
+      "confidence_score": 0.7,
+      "latency_ms": 25910.628299985547
+    },
+    {
+      "id": "5a7bbb64554299042af8f7cc",
+      "question": "Who is older, Annie Morton or Terry Richardson?",
+      "gold_answer": "Terry Richardson",
+      "predicted_answer": "The provided documents do not contain information about who is older, Annie Morton or Terry Richardson.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Annie Morton",
+        "Terry Richardson"
+      ],
+      "pred_titles": [
+        "Annie Morton",
+        "Gumbo (PJ Morton album)",
+        "Kenton Richardson",
+        "Lady Gaga x Terry Richardson",
+        "Snoecks"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.23529411764705882,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.05063291139240507,
+      "rouge_l": 0.23529411764705882,
+      "faithfulness": 0.7333333333333333,
+      "confidence_score": 0.7,
+      "latency_ms": 27590.600099996664
+    },
+    {
+      "id": "5a8db19d5542994ba4e3dd00",
+      "question": "Are Local H and For Against both from the United States?",
+      "gold_answer": "yes",
+      "predicted_answer": "According to the provided documents, Local H and For Against are both from the United States.\nLocal H is described as an American rock band originally formed by guitarist and vocalist Scott Lucas, bassist Matt Garcia, drummer Joe Daniels, and lead guitarist John Sparkman in Zion, Illinois in 1987. Source: For Against is stated to be a United States post-punk/dream pop band from Lincoln, Nebraska. Source:\nThe documents confirm that both bands originate within the United States. Specifically, Local H is based in Illinois and For Against is based in Nebraska.\nFurthermore, the context reveals additional connections. Suffrajett, another United States rock band, has toured with Local H, as indicated in Source. Ophur notes that Local H appeared on a bill alongside other US bands, including Veruca Salt, at a concert in the Midwestern United States, demonstrating their presence within the American music scene. Source:\nIts important to note that the provided documents do not offer detailed information about the specific locations of the bands current activities or the exact dates of their formation. However, they clearly establish that both Local H and For Against are based in the United States.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "For Against",
+        "Local H"
+      ],
+      "pred_titles": [
+        "Amherst, Massachusetts",
+        "For Against",
+        "Local H",
+        "Ophur",
+        "Suffrajett"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.5943396226415094,
+      "confidence_score": 0.7,
+      "latency_ms": 22859.663700015517
+    },
+    {
+      "id": "5a7166395542994082a3e814",
+      "question": "What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",
+      "gold_answer": "Kansas Song",
+      "predicted_answer": "According to the provided documents, the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area is Kansas Song (Were From Kansas).\nThis information is found in [TEXT] | Source: Kansas Song.txt | Section: Document Root. The document states, Kansas Song (Were From Kansas) is a fight song of the University of Kansas.\nThe University of Kansas, as described in [TEXT] | Source: University of Kansas.txt | Section: Document Root, has a main campus in Lawrence, Kansas, and branch campuses in the Kansas City metropolitan area, including the Edwards Campus in Overland Park and the universitys medical school in Kansas City.\nThe other documents provide details about the universitys history, location within the Kansas City metropolitan area, and related institutions, but none contain the name of the fight song. For example, [TEXT] | Source: Kansas City metropolitan area.txt | Section: Document Root describes the metropolitan area and its constituent cities, while [TEXT] | Source: University of MissouriKansas City.txt | Section: Document Root details the University of MissouriKansas City itself.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Kansas Song",
+        "University of Kansas"
+      ],
+      "pred_titles": [
+        "Kansas Song",
+        "North Kansas City, Missouri",
+        "University of Kansas",
+        "University of Missouri\u2013Kansas City",
+        "University of the Incarnate Word"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.025157232704402517,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.010139416983523449,
+      "rouge_l": 0.025157232704402517,
+      "faithfulness": 0.6231884057971014,
+      "confidence_score": 0.7,
+      "latency_ms": 27489.475100010168
+    },
+    {
+      "id": "5a877e5d5542993e715abf7d",
+      "question": "What screenwriter with credits for \"Evolution\" co-wrote a film starring Nicolas Cage and T\u00e9a Leoni?",
+      "gold_answer": "David Weissman",
+      "predicted_answer": "According to the provided documents, David Weissman co-wrote the film Evolution (2001) which starred Nicolas Cage and Ta Leoni.\nThe information is found in [TEXT] | Source: David Weissman.txt | Section: Document Root. This document states: David Weissman is a screenwriter and director. His film credits include The Family Man (2000), Evolution (2001), and When in Rome (2010).\nFurthermore, [TEXT] | Source: The Family Man.txt | Section: Document Root provides additional details about The Family Man, noting that David Diamond and David Weissman co-wrote the film and it starred Nicolas Cage and Ta Leoni. This confirms Weissmans involvement in the film alongside Cage and Leoni.\nThe other documents listed through discuss other films starring Nicolas Cage and Ta Leoni, but do not provide information about Weissmans co-writing credits for Evolution. They detail other projects such as Deadfall, Drive Angry, It Could Happen to You, Season of the Witch, City of Angels, Time to Kill, Ungod, and Gone in 60 Seconds, but none mention his collaboration on Evolution.\n\nThe documents also indicate that The Family Man is a 2000 American romantic comedy-drama film directed by Brett Ratner, written by David Diamond and David Weissman, and starring Nicolas Cage and Ta Leoni. The documents also indicate that Deadfall is a 1993 crime drama film directed by Christopher Coppola. The documents also indicate that Drive Angry is a 2011 American fantasy action film starring Nicolas Cage and Amber Heard, and directed by Patrick Lussier.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "David Weissman",
+        "The Family Man"
+      ],
+      "pred_titles": [
+        "David Weissman",
+        "Deadfall (1993 film)",
+        "Drive Angry",
+        "It Could Happen to You (1994 film)",
+        "The Family Man"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.01809954751131222,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.007279344858962694,
+      "rouge_l": 0.01809954751131222,
+      "faithfulness": 0.6578947368421053,
+      "confidence_score": 0.7,
+      "latency_ms": 23147.03669998562
+    },
+    {
+      "id": "5ab3b0bf5542992ade7c6e39",
+      "question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+      "gold_answer": "1999",
+      "predicted_answer": "The provided documents do not contain information about this topic.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "End of Days (film)",
+        "Oh My God (Guns N' Roses song)"
+      ],
+      "pred_titles": [
+        "Arnold Schwarzenegger filmography",
+        "End of Days (film)",
+        "Get Christie Love!",
+        "Last Action Hero",
+        "Oh My God (Guns N' Roses song)"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.1111111111111111,
+      "confidence_score": 0.7,
+      "latency_ms": 25504.05459999456
+    },
+    {
+      "id": "5ab56e32554299637185c594",
+      "question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+      "gold_answer": "no",
+      "predicted_answer": "The provided documents do not contain information about whether Random House Tower and 888 7th Avenue are both used for real estate.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "888 7th Avenue",
+        "Random House Tower"
+      ],
+      "pred_titles": [
+        "888 7th Avenue",
+        "Pershing Square Capital Management",
+        "Random House Tower",
+        "Real estate technology",
+        "Villard (imprint)"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.7619047619047619,
+      "confidence_score": 0.7,
+      "latency_ms": 25864.999400015222
+    },
+    {
+      "id": "5ab6d09255429954757d337d",
+      "question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+      "gold_answer": "from 1986 to 2013",
+      "predicted_answer": "According to the provided documents, Sir Alex Ferguson managed Manchester United from 1986 to 2013.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "1995\u201396 Manchester United F.C. season",
+        "Alex Ferguson"
+      ],
+      "pred_titles": [
+        "Alex Ferguson",
+        "Ernest Mangnall",
+        "Joshua Parlby",
+        "Matt Busby",
+        "Sir Matt Busby Sports Complex"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.4444444444444445,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.10256410256410256,
+      "rouge_l": 0.4444444444444445,
+      "faithfulness": 0.7692307692307693,
+      "confidence_score": 0.7,
+      "latency_ms": 23191.318900004262
+    },
+    {
+      "id": "5a75e05c55429976ec32bc5f",
+      "question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+      "gold_answer": "9,984",
+      "predicted_answer": "The provided documents do not contain information about the population of the country in which Brown State Fishing Lake is located.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Brown County, Kansas",
+        "Brown State Fishing Lake"
+      ],
+      "pred_titles": [
+        "Brown County, Kansas",
+        "Brown State Fishing Lake",
+        "Fishing Lake",
+        "Neosho State Fishing Lake",
+        "Osage State Fishing Lake"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.6666666666666666,
+      "confidence_score": 0.7,
+      "latency_ms": 23845.33320000628
+    },
+    {
+      "id": "5ab3e45655429976abd1bcd4",
+      "question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+      "gold_answer": "the North Atlantic Conference",
+      "predicted_answer": "The provided documents do not contain information about this topic.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "America East Conference",
+        "Vermont Catamounts men's soccer"
+      ],
+      "pred_titles": [
+        "2010\u201311 Vermont Catamounts men's basketball team",
+        "America East Conference",
+        "Vermont Catamounts men's basketball",
+        "Vermont Catamounts men's ice hockey",
+        "Vermont Catamounts men's soccer"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.0,
+      "confidence_score": 0.7,
+      "latency_ms": 15108.827899995958
+    },
+    {
+      "id": "5ab29c24554299449642c932",
+      "question": "Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?",
+      "gold_answer": "yes",
+      "predicted_answer": "The provided documents do not contain information about this topic.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Ambroise Thomas",
+        "Giuseppe Verdi"
+      ],
+      "pred_titles": [
+        "Ambroise Thomas",
+        "Ferdinando Provesi",
+        "Giuseppe Verdi",
+        "Giuseppe Verdi (film)",
+        "Teatro Giuseppe Verdi"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.2222222222222222,
+      "confidence_score": 0.7,
+      "latency_ms": 28862.858100008452
+    },
+    {
+      "id": "5ae0d4c9554299603e418468",
+      "question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+      "gold_answer": "1969 until 1974",
+      "predicted_answer": "According to the provided documents, Roger Olaf Egeberg was Assistant Secretary for Health and Scientific Affairs during the Nixon administration. Specifically, he held this position during the Nixon administration. Richard Nixon served as President from 1969 to 1974.\nThe document states that Roger Egeberg was General Douglas MacArthurs personal physician during World War II in the Pacific theater. His other roles included Assistant Secretary for Health and Scientific Affairs in the Department of Health, Education, and Welfare (now the United States Department of Health and Human Services) during the Nixon administration.\nFurthermore, document describes the Office of Population Affairs, stating it serves as the focal point to advise the Secretary and the Assistant Secretary for Health on a wide range of reproductive health topics, including adolescent pregnancy, family planning, and sterilization, as well as other population issues. Created by an Act of Congress in 1970 (Public Law 91-572, 84 Stat. 1504, Dec. 24. 1970), the Office of Population Affairs, under the direction of the Deputy Assistant Secretary of Population Affairs (DASPA), has three component offices responsible for the oversight of program functions: Office of Family Planning, Office of Adolescent Pregnancy Programs, and Office of Research and Evaluation. This indicates Egebergs involvement within the Nixon administrations broader health initiatives.\nIts important to note that the other documents concerning figures like Douglas Bennet, Bradford Campbell, Robert Hormats, and Richard Nixon detail different roles and administrations within the U.S. government. They do not directly address the years during which Roger Egeberg served as Assistant Secretary for Health and Scientific Affairs.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Richard Nixon",
+        "Roger O. Egeberg"
+      ],
+      "pred_titles": [
+        "Bradford P. Campbell",
+        "Douglas J. Bennet",
+        "Robert Hormats",
+        "Robert R. Hood",
+        "Roger O. Egeberg"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.01680672268907563,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0033869602032176125,
+      "rouge_l": 0.01680672268907563,
+      "faithfulness": 0.8088235294117647,
+      "confidence_score": 0.7,
+      "latency_ms": 27517.651000001933
+    },
+    {
+      "id": "5a8133725542995ce29dcbdb",
+      "question": "Which writer was from England, Henry Roth or Robert Erskine Childers?",
+      "gold_answer": "Robert Erskine Childers DSC",
+      "predicted_answer": "Robert Erskine Childers was from England. According to the provided documents, several individuals were related to Robert Erskine Childers, but only one of the writers listed was from England.\nRobert Erskine Childers DSC (25 June 1870 24 November 1922), universally known as Erskine Childers, was a British writer, whose works included the influential novel The Riddle of the Sands, and a Fenian revolutionary who smuggled guns to Ireland in his sailing yacht Asgard.\" Source: He was executed by the authorities of the nascent Irish Free State during the Irish Civil War. According to the text, his wife was Molly Childers, who was the daughter of Dr Hamilton Osgood and Margaret Cushing Osgood of Beacon Hill, Boston, Massachusetts. Source:\nFurthermore, the document Asgard (yacht) states that Asgard is a 51 ft gaff rigged yacht. She was owned by the English-born writer and Irish nationalist Erskine Childers and his wife Molly Childers. Source:\nIn contrast, Henry Roth (February 8, 1906 October 13, 1995) was an American novelist and short story writer. Source: The documents do not provide any information about Henry Roths nationality or origins.\nThe document Robert Barton.txt notes that Robert Barton was a double first cousin and close friend of Robert Erskine Childers. Source: This confirms that Robert Erskine Childers was English, while Henry Roth was American.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Henry Roth",
+        "Robert Erskine Childers"
+      ],
+      "pred_titles": [
+        "Erskine Barton Childers",
+        "Gretchen Osgood Warren",
+        "Henry Roth",
+        "Molly Childers",
+        "Robert Erskine Childers"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.03960396039603961,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.016032064128256515,
+      "rouge_l": 0.03960396039603961,
+      "faithfulness": 0.7258064516129032,
+      "confidence_score": 0.7,
+      "latency_ms": 25503.874199988786
+    },
+    {
+      "id": "5ae7a8175542993210983ed8",
+      "question": "Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?",
+      "gold_answer": "Pedro Rodr\u00edguez",
+      "predicted_answer": "According to the table, Sergio Prez is the only other Mexican to have finished on the podium.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Formula One drivers from Mexico",
+        "Sergio P\u00e9rez"
+      ],
+      "pred_titles": [
+        "2014 Bahrain Grand Prix",
+        "Force India VJM04",
+        "Formula One drivers from Mexico",
+        "Michael James Lewis",
+        "Tony Ave"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.7692307692307693,
+      "confidence_score": 0.7,
+      "latency_ms": 15423.114400007762
+    },
+    {
+      "id": "5ae6050f55429929b0807a5e",
+      "question": "This singer of A Rather Blustery Day also voiced what hedgehog?",
+      "gold_answer": "Sonic",
+      "predicted_answer": "According to the provided documents, Jim Cummings voiced the hedgehog in A Rather Blustery Day.\nKate Higgins text states that Jim Cummings voiced Miles Tails Prower in the video game series Sonic the Hedgehog. Furthermore, he voices Kate, Stinky and Lilly in the Alpha and Omega sequels.\nThe text from Winnie the Pooh and the Blustery Day confirms that Jim Cummings performed The Wonderful Thing About Tiggers, a song that Tigger sings. This song is repeatedly featured in Winnie the Pooh and Tigger Too! and The Many Adventures of Winnie the Pooh.\nAdditionally, the text from Heffalumps and Woozles indicates that Jim Cummings performed this song in Winnie the Pooh and the Blustery Day.\nThe text from Hip Hip Pooh-Ray! also confirms Jim Cummings role in Winnie the Pooh and the Blustery Day, where he sings the song alongside Pooh and Piglet.\nFinally, the text from Little Black Rain Cloud notes that Jim Cummings performed the song in Winnie the Pooh and the Blustery Day, and that an instrumental version was incorporated into The Many Adventures of Winnie the Pooh.\nTherefore, Jim Cummings voiced the hedgehog in A Rather Blustery Day.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "A Rather Blustery Day",
+        "Jim Cummings"
+      ],
+      "pred_titles": [
+        "A Rather Blustery Day",
+        "Kate Higgins",
+        "The Rain Rain Rain Came Down Down Down",
+        "The Wonderful Thing About Tiggers",
+        "Winnie the Pooh and the Blustery Day"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.01234567901234568,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0024783147459727386,
+      "rouge_l": 0.01234567901234568,
+      "faithfulness": 0.8026315789473685,
+      "confidence_score": 0.7,
+      "latency_ms": 24658.30399998231
+    },
+    {
+      "id": "5adddccd5542997dc7907069",
+      "question": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+      "gold_answer": "keyboard function keys",
+      "predicted_answer": "The provided documents do not contain information about this topic.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Apple Remote",
+        "Front Row (software)"
+      ],
+      "pred_titles": [
+        "Apple Remote",
+        "Apple Remote Desktop",
+        "Remote control",
+        "Siri Remote",
+        "Universal remote"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.2222222222222222,
+      "confidence_score": 0.7,
+      "latency_ms": 10575.776400015457
+    },
+    {
+      "id": "5ae2070a5542994d89d5b313",
+      "question": "Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",
+      "gold_answer": "Badly Drawn Boy",
+      "predicted_answer": "The provided documents do not contain information about comparing the instrument to person ratio of Badly Drawn Boy and Wolf Alice.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Badly Drawn Boy",
+        "Wolf Alice"
+      ],
+      "pred_titles": [
+        "About a Boy (soundtrack)",
+        "Silent Sigh",
+        "Something to Talk About (Badly Drawn Boy song)",
+        "The Hour of Bewilderbeast",
+        "Under an Hour"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.2727272727272727,
+      "sp_precision": 0.0,
+      "sp_recall": 0.0,
+      "sp_f1": 0.0,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.2727272727272727,
+      "faithfulness": 0.47368421052631576,
+      "confidence_score": 0.7,
+      "latency_ms": 25509.648700011894
+    },
+    {
+      "id": "5ae22b8d554299234fd0440f",
+      "question": "What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?",
+      "gold_answer": "World's Best Goalkeeper",
+      "predicted_answer": "According to the IFFHS Worlds Best Goalkeeper.txt document, Peter Bolesaw Schmeichel MBE was voted the IFFHS Worlds Best Goalkeeper in 1992 and 1993. The document states: Peter Bolesaw Schmeichel MBE (]; born 18 November 1963) is a Danish former professional footballer who played as a goalkeeper, and was voted the IFFHS Worlds Best Goalkeeper in 1992 and 1993.\nThe document also specifies that the IFFHS Worlds Best Goalkeeper award was established in 1987 and that votes are cast by IFFHSs editorial staff as well as experts from different continents. The document further notes that currently the worlds best goalkeeper from 2013-2016 is Manuel Neuer.\nThe Peter Schmeichel.txt document confirms that Peter Bolesaw Schmeichel was the father of Kasper Schmeichel. It states: Kasper Peter Schmeichel (]; born 5 November 1986) is a Danish professional footballer who plays as a goalkeeper for Premier League club Leicester City and the Denmark national team. He is the son of former Manchester United and Danish international goalkeeper Peter Schmeichel.\nThe IFFHS Worlds Best Club Coach.txt document provides background on the IFFHS voting process, indicating that votes were cast by IFFHSs editorial staff as well as experts from 89 countries spanning six different continents.\nThe other documents (Gus Williams, Isaak Hassler, Sommeren 92, Pel, Kasper Hvidt, and IFFHS Worlds Best Goalkeeper) do not contain information about the IFFHS vote for Peter Schmeichel in 1992.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Kasper Schmeichel",
+        "Peter Schmeichel"
+      ],
+      "pred_titles": [
+        "Gus Williams (musician)",
+        "IFFHS World's Best Club Coach",
+        "Isaak Hassler",
+        "Peter Schmeichel",
+        "Sommeren '92"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.028708133971291867,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.005791505791505791,
+      "rouge_l": 0.028708133971291867,
+      "faithfulness": 0.7735849056603774,
+      "confidence_score": 0.7,
+      "latency_ms": 28734.74830001942
+    },
+    {
+      "id": "5a722b8655429971e9dc9329",
+      "question": "Who was the writer of These Boots Are Made for Walkin' and who died in 2007?",
+      "gold_answer": "Barton Lee Hazlewood",
+      "predicted_answer": "The provided documents do not contain information about who died in 2007.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Lee Hazlewood",
+        "These Boots Are Made for Walkin'"
+      ],
+      "pred_titles": [
+        "Boots (EP)",
+        "Boots (album)",
+        "Jim Shoulders",
+        "Nancy Sinatra",
+        "These Boots Are Made for Walkin'"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.45454545454545453,
+      "confidence_score": 0.7,
+      "latency_ms": 24214.736800000537
+    },
+    {
+      "id": "5adf37a95542995ec70e8f97",
+      "question": "The 2011\u201312 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",
+      "gold_answer": "1838",
+      "predicted_answer": "According to the provided documents, Virginia Commonwealth University (VCU) was founded in 1838. This information is found in [TEXT] | Source: Virginia Commonwealth University.txt | Section: Document Root, which states: Virginia Commonwealth University (VCU) is a public research university located in Richmond, Virginia. VCU was founded in 1838 as the medical department of HampdenSydney College, becoming the Medical College of Virginia in 1854.\nThe 201112 VCU Rams mens basketball team, led by head coach Shaka Smart, is discussed in [TEXT] | Source: 201112 VCU Rams mens basketball team.txt | Section: Document Root. While this document focuses on the basketball teams performance during that season, it confirms the universitys founding year as 1838.\nFurthermore, other documents related to VCUs mens basketball teams over the years including those from 2004-05, 2010-11, 2012-13, and 2014-15 all reference VCUs founding year as 1838. These documents detail various seasons and tournament achievements of the VCU Rams, but consistently state the universitys origin date. The 2010-11 team, for example, [TEXT] | Source: 201011 VCU Rams mens basketball team.txt | Section: Document Root, notes that The Rams, led by second year head coach Shaka Smart, played their home games at the Stuart C. Siegel Center.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "2011\u201312 VCU Rams men's basketball team",
+        "Virginia Commonwealth University"
+      ],
+      "pred_titles": [
+        "1995\u201396 VCU Rams men's basketball team",
+        "2010\u201311 VCU Rams men's basketball team",
+        "2011\u201312 VCU Rams men's basketball team",
+        "2012\u201313 VCU Rams men's basketball team",
+        "2015\u201316 VCU Rams men's basketball team"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.011111111111111112,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.002229654403567447,
+      "rouge_l": 0.011111111111111112,
+      "faithfulness": 0.5588235294117647,
+      "confidence_score": 0.7,
+      "latency_ms": 29726.897700020345
+    },
+    {
+      "id": "5abd259d55429924427fcf1a",
+      "question": "Are both Dictyosperma, and Huernia described as a genus?",
+      "gold_answer": "yes",
+      "predicted_answer": "According to the provided documents, both *Huernia* and *Dictyosperma* are described as a genus.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Dictyosperma",
+        "Huernia"
+      ],
+      "pred_titles": [
+        "Dictyosperma",
+        "Huernia"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 1.0,
+      "sp_recall": 1.0,
+      "sp_f1": 1.0,
+      "sp_em": 1.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.6666666666666666,
+      "confidence_score": 0.7,
+      "latency_ms": 21180.170400009956
+    },
+    {
+      "id": "5a828c8355429966c78a6a50",
+      "question": "Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?",
+      "gold_answer": "Henry J. Kaiser",
+      "predicted_answer": "Henry J. Kaiser was known as the father of modern American shipbuilding. According to the document Henry John Kaiser (May 9, 1882 August 24, 1967) was an American industrialist who became known as the father of modern American shipbuilding. He established the Kaiser Shipyards, which built Liberty ships during World War II. The document states, Kaiser ranked 20th among U.S. corporations in the value of wartime production contracts. The shipyards were owned by the Kaiser Shipbuilding Company, a creation of American industrialist Henry J. Kaiser, (1882-1967), who established the shipbuilding company around 1939 in order to help meet the construction goals set by the United States Maritime Commission for merchant shipping.\nThe document further details Kaiser Ventures (formerly Kaiser Steel) corporation, founded by Henry J. Kaiser to provide steel plate for shipbuilding. It notes that Kaiser Steel captured, along with the U.S. Steel plant in Utah, much of the Pacific Coast steel market by the late 1950s. The document confirms that Kaiser Ventures, Inc. is the successor to Kaiser Steel Corporation.\nAccording to the document, Kaisers work establishing the Kaiser Shipyards and his involvement in large construction projects contributed to his recognition as the father of modern American shipbuilding. Edgar Kaiser Sr., as described in, was a key figure in Kaiser Aluminum and Chemical Corporation, and Kaiser Steel Corporation, reflecting the breadth of Kaisers industrial empire. The document highlights that Edgar Kaiser Jr., Kaisers grandson, was involved in the financial sector, demonstrating a multi-generational impact of Kaisers industrial legacy.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Henry J. Kaiser",
+        "Kaiser Ventures"
+      ],
+      "pred_titles": [
+        "Edgar Kaiser Jr.",
+        "Edgar Kaiser Sr.",
+        "Henry J. Kaiser",
+        "Kaiser Shipyards",
+        "Kaiser Ventures"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.026666666666666665,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.010752688172043012,
+      "rouge_l": 0.026666666666666665,
+      "faithfulness": 0.7983870967741935,
+      "confidence_score": 0.7,
+      "latency_ms": 27500.036599987652
+    },
+    {
+      "id": "5a8a3e745542996c9b8d5e70",
+      "question": "What is the name for the adventure in \"Tunnels and Trolls\", a game designed by Ken St. Andre?",
+      "gold_answer": "Arena of Khazan",
+      "predicted_answer": "The provided documents do not contain information about the name for an adventure in Tunnels and Trolls.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Arena of Khazan",
+        "Tunnels &amp; Trolls"
+      ],
+      "pred_titles": [
+        "Arena of Khazan",
+        "Mercenaries, Spies and Private Eyes",
+        "Starfaring",
+        "Tunnels &amp; Trolls",
+        "Tunnels &amp; Trolls: Crusaders of Khazan",
+        "Tunnels &amp; Trolls_ Crusaders of Khazan"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.6428571428571429,
+      "confidence_score": 0.7,
+      "latency_ms": 19454.866399988532
+    },
+    {
+      "id": "5ac23ff0554299636651994d",
+      "question": "When was Poison's album \"Shut Up, Make Love\" released?",
+      "gold_answer": "2000",
+      "predicted_answer": "According to the documents, Poisons album Shut Up, Make Love was released in 2000.\nThe document Shut Up, Make Love.txt states that Shut Up, Make Love is a song by American rock band Poison, released in 2000, and was the first single presented to radio stations from their 2000 Crack a Smile...and More! album.\nFurthermore, Be the One (Poison song).txt clarifies that the song was released as part of a February 2000 promo single, Crack a Smileand More! which included Shut Up, Make Love as a B-side. This album, Crack a Smileand More!, was released on March 14, 2000, and charted at #131 on The Billboard 200.\nThe document Poison (American band).txt provides additional context, noting that Poisons breakthrough debut album, Look What the Cat Dragged In, was released in 1986, and their subsequent albums continued their success, including Flesh & Blood. However, its the information within Shut Up, Make Love.txt and Be the One (Poison song).txt that directly answers the question of the albums release year.\n\nThe documents also indicate that \"Be the One\" is a power ballad by American rock band Poison. The documents also indicate that \"The Longer We Make Love\" is a song recorded by American singer Barry White for his 1999 album, \"Staying Power\". The documents also indicate that Mind If We Make Love to You is an album by the American power pop group Wondermints.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Poison (American band)",
+        "Shut Up, Make Love"
+      ],
+      "pred_titles": [
+        "Be the One (Poison song)",
+        "Make Love",
+        "Mind If We Make Love to You",
+        "Shut Up, Make Love",
+        "The Longer We Make Love"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.00980392156862745,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0019665683382497547,
+      "rouge_l": 0.00980392156862745,
+      "faithfulness": 0.780952380952381,
+      "confidence_score": 0.7,
+      "latency_ms": 24024.052299995674
+    },
+    {
+      "id": "5ae4a3265542995ad6573de5",
+      "question": "Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?",
+      "gold_answer": "Fujioka, Gunma",
+      "predicted_answer": "According to the table, Buck-Tick hails from Fujioka, Gunma, Japan.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Buck-Tick",
+        "Hayden (musician)"
+      ],
+      "pred_titles": [
+        "Atsushi Sakurai",
+        "Hayden (musician)",
+        "Kyo (musician)",
+        "Masami Tsuchiya",
+        "Mild and Hazy"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.3636363636363636,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0816326530612245,
+      "rouge_l": 0.3636363636363636,
+      "faithfulness": 0.6666666666666666,
+      "confidence_score": 0.7,
+      "latency_ms": 22412.303799996153
+    },
+    {
+      "id": "5ae0361155429925eb1afc2c",
+      "question": "Which  French ace pilot and adventurer fly L'Oiseau Blanc",
+      "gold_answer": "Charles Eug\u00e8ne",
+      "predicted_answer": "According to the provided documents, Charles Nungesser and Franois Coli flew LOiseau Blanc.\nThe document LOiseau Blanc states: The aircraft was flown by French World War I aviation heroes, Charles Nungesser and Franois Coli.\nFurthermore, document Levasseur PL.8 details that Levasseur built the aircraft in 1927, specifically for pilots Charles Nungesser and Franois Coli for a transatlantic attempt to win the Orteig Prize. This confirms that Nungesser and Coli were the pilots of the aircraft known as LOiseau Blanc.\nDocument Georges Madon mentions that on the Paris side of the Atlantic their competitors were another World War One French ace, Charles Nungesser, and his navigator Francois Coli.\nThe document Wooster and Davis also notes that competitors for the prize were French World War One ace Rene Fonck and his crew of three, USN Commander Richard Evelyn Byrd, Clarence Chamberlain and a young airmail pilot named Charles Lindbergh. On the Paris side of the Atlantic their competitors were another World War One French ace, Charles Nungesser, and his navigator Franois Coli.\nFinally, document W. E. Johns describes William Earl Johns as the creator of the ace pilot and adventurer Biggles, and document Paul Sauvage (aviator) details the achievements of Sergeant Paul Joannes Sauvage as a French World War I flying ace. These documents do not directly address the pilots of LOiseau Blanc.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Charles Nungesser",
+        "L'Oiseau Blanc"
+      ],
+      "pred_titles": [
+        "Charles Nungesser",
+        "Georges Madon",
+        "Gervais Raoul Lufbery",
+        "Paul Sauvage (aviator)",
+        "W. E. Johns"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.009852216748768473,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0019821605550049554,
+      "rouge_l": 0.009852216748768473,
+      "faithfulness": 0.7864077669902912,
+      "confidence_score": 0.7,
+      "latency_ms": 27008.55309999315
+    },
+    {
+      "id": "5abc0a5d5542993f40c73c64",
+      "question": "Are Freakonomics and In the Realm of the Hackers both American documentaries?",
+      "gold_answer": "no",
+      "predicted_answer": "The provided documents do not contain information about whether Freakonomics and In the Realm of the Hackers are both American documentaries.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Freakonomics (film)",
+        "In the Realm of the Hackers"
+      ],
+      "pred_titles": [
+        "Freakonomics (film)",
+        "Hackers (film)",
+        "Heidi Ewing",
+        "In the Realm of the Hackers",
+        "Psycho Realm"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.5,
+      "confidence_score": 0.7,
+      "latency_ms": 26551.68939998839
+    },
+    {
+      "id": "5a7cc50e554299452d57ba3e",
+      "question": "Which band, Letters to Cleo or Screaming Trees, had more members?",
+      "gold_answer": "Letters to Cleo",
+      "predicted_answer": "The provided documents do not contain information about this topic.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Letters to Cleo",
+        "Screaming Trees"
+      ],
+      "pred_titles": [
+        "Gary Lee Conner",
+        "Letters to Cleo",
+        "Screaming Trees",
+        "Screaming Trees discography",
+        "Van Conner"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.3333333333333333,
+      "confidence_score": 0.7,
+      "latency_ms": 9272.33750000596
+    },
+    {
+      "id": "5abf63f15542997ec76fd3ea",
+      "question": "Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?",
+      "gold_answer": "October 1922",
+      "predicted_answer": "The provided documents do not contain information about the specific end date of the civil war.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Russian Civil War",
+        "Socialist Revolutionary Party"
+      ],
+      "pred_titles": [
+        "Battle of Romanovka",
+        "Communism in Russia",
+        "Left-wing uprisings against the Bolsheviks",
+        "Russian Civil War",
+        "Socialist Revolutionary Party"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.38461538461538464,
+      "confidence_score": 0.7,
+      "latency_ms": 26431.36260000756
+    },
+    {
+      "id": "5a8ef2a75542995a26add583",
+      "question": "Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?",
+      "gold_answer": "2000",
+      "predicted_answer": "According to the documents, Carlo Rovelli, the author of *Seven Brief Lessons on Physics*, has worked in France since 2000.\nThe document states: Carlo Rovelli (born 3 May 1956) is an Italian theoretical physicist and writer who has worked in Italy, the United States and since 2000, in France.\nThe document confirms that Carlo Rovelli wrote *Seven Brief Lessons on Physics*. It states: Seven Brief Lessons on Physics (Italian: \"\" ) is a short book by the Italian physicist Carlo Rovelli.\nTherefore, based on the provided information, Carlo Rovelli began working in France in the year 2000.\n\nThe documents also indicate that Carlo Rovelli (born 3 May 1956) is an Italian theoretical physicist and writer who has worked in Italy, the United States and since 2000, in France. The documents also indicate that Guido Caldarelli (born in Rome on 8 April 1967) is an Italian physicist (statistical physics) and full professor in Theoretical Physics at IMT School for Advanced Studies Lucca. The documents also indicate that Enrico Fermi ( ; ] ; 29 September 1901 28 November 1954) was an Italian physicist and the creator of the world's first nuclear reactor, the Chicago Pile-1.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Carlo Rovelli",
+        "Seven Brief Lessons on Physics"
+      ],
+      "pred_titles": [
+        "Carlo Rovelli",
+        "Claudio Pellegrini",
+        "Enrico Fermi",
+        "Guido Caldarelli",
+        "Seven Brief Lessons on Physics"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.011834319526627219,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.004750593824228029,
+      "rouge_l": 0.011834319526627219,
+      "faithfulness": 0.8518518518518519,
+      "confidence_score": 0.7,
+      "latency_ms": 16218.773100001272
+    },
+    {
+      "id": "5a80721b554299485f5985ef",
+      "question": "The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",
+      "gold_answer": "World War II",
+      "predicted_answer": "The provided documents do not contain information about this topic.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Livesey Hall War Memorial",
+        "World War II casualties"
+      ],
+      "pred_titles": [
+        "Alamein Memorial",
+        "Freetown Memorial",
+        "Livesey Hall War Memorial",
+        "Rainham War Memorial",
+        "World War II casualties"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.2222222222222222,
+      "confidence_score": 0.7,
+      "latency_ms": 9102.34599999967
+    },
+    {
+      "id": "5ab51dae5542991779162d82",
+      "question": "Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?",
+      "gold_answer": "no",
+      "predicted_answer": "The provided documents do not contain information about whether both Elko Regional Airport and Gerald R.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Elko Regional Airport",
+        "Gerald R. Ford International Airport"
+      ],
+      "pred_titles": [
+        "Elko Regional Airport",
+        "Gerald R. Ford Freeway",
+        "Gerald R. Ford International Airport",
+        "Grantley Adams International Airport",
+        "John Glenn Columbus International Airport"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.5333333333333333,
+      "confidence_score": 0.7,
+      "latency_ms": 19436.14009997691
+    },
+    {
+      "id": "5a7571135542992d0ec05f98",
+      "question": "Ralph Hefferline was a psychology professor at a university that is located in what city?",
+      "gold_answer": "New York City",
+      "predicted_answer": "The provided documents do not contain information about the city where Ralph Hefferline taught.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Columbia University",
+        "Ralph Hefferline"
+      ],
+      "pred_titles": [
+        "E. Mavis Hetherington",
+        "Frank L. Schmidt",
+        "Kimberly Young",
+        "Princeton Neuroscience Institute",
+        "Ralph Hefferline"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.13333333333333333,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0303030303030303,
+      "rouge_l": 0.13333333333333333,
+      "faithfulness": 0.3333333333333333,
+      "confidence_score": 0.7,
+      "latency_ms": 22023.050899995724
+    },
+    {
+      "id": "5a7a0e1e5542990783324e1a",
+      "question": "Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?",
+      "gold_answer": "Scotch Collie",
+      "predicted_answer": "According to the Scotch Collie.txt document, Other ancestors include the Gordon and Irish Setters.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Manchester Terrier",
+        "Scotch Collie"
+      ],
+      "pred_titles": [
+        "Feist (dog)",
+        "Manchester Terrier",
+        "Scotch Collie",
+        "Teddy Roosevelt Terrier",
+        "Toy Manchester Terrier"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.14285714285714285,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0625,
+      "rouge_l": 0.14285714285714285,
+      "faithfulness": 0.75,
+      "confidence_score": 0.7,
+      "latency_ms": 26753.406399977393
+    },
+    {
+      "id": "5a74106b55429979e288289e",
+      "question": "Where is the company that Sachin Warrier worked for as a software engineer headquartered? ",
+      "gold_answer": "Mumbai",
+      "predicted_answer": "According to the table, Sachin Warrier worked as a software engineer for Cloudera following their acquisition of Datapad in 2014.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Sachin Warrier",
+        "Tata Consultancy Services"
+      ],
+      "pred_titles": [
+        "Alec Muffett",
+        "Sachin Bansal",
+        "Sachin Warrier",
+        "Wes McKinney",
+        "William Connolley"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.8888888888888888,
+      "confidence_score": 0.7,
+      "latency_ms": 16434.270900004776
+    },
+    {
+      "id": "5a79311755429970f5fffe67",
+      "question": "A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",
+      "gold_answer": "1962",
+      "predicted_answer": "According to the document Is, the Japanese manga series based on a 16-year-old high school student Ichitaka Seto is written and illustrated by Masakazu Katsura, born December 10, 1962.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "I&quot;s",
+        "Masakazu Katsura"
+      ],
+      "pred_titles": [
+        "Haven't You Heard? I'm Sakamoto",
+        "Haven't You Heard_ I'm Sakamoto",
+        "I&quot;s",
+        "Neuro: Supernatural Detective",
+        "Neuro_ Supernatural Detective",
+        "Silver Spoon (manga)",
+        "The Kindaichi Case Files"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.07407407407407407,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.015151515151515154,
+      "rouge_l": 0.07407407407407407,
+      "faithfulness": 0.92,
+      "confidence_score": 0.7,
+      "latency_ms": 19490.68570000236
+    },
+    {
+      "id": "5ab2d3df554299194fa9352c",
+      "question": "The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?",
+      "gold_answer": "sovereignty",
+      "predicted_answer": "The Battle of Adwa secured Ethiopian sovereignty for Ethiopia.\nAccording to the Battle of Adwa.txt, this climactic battle of the First Italo-Ethiopian War, was a decisive defeat for Italy and secured Ethiopian sovereignty. The Treaty of Addis Ababa.txt further details this, stating This treaty superseded a secret agreement between Ethiopia and Italy negotiated days after the decisive Battle of Adwa in March of the same year, in which Ethiopian forces commanded by Menelik II defeated the Italians. The most important concession the Italians made was the abrogation of the Treaty of Wuchale and recognizing Ethiopia as an independent country.\nThe Battle of Adwa, as described in the First Italo-Ethiopian War.txt, was a pivotal moment where Ethiopia, supported by Russia and France, successfully repelled the Italian invasion. The victory, largely due to the leadership of Ras Makonnen, ensured Ethiopias freedom from colonization. The outline of Ethiopia.txt reinforces this, noting that Ethiopias borders underwent significant territorial expansion to its modern borders for the rest of the century, especially by Emperor Menelik II and Ras Gobena, culminating in its victory over the Italians at the Battle of Adwa in 1896 with the military leadership of Ras Makonnen, and ensuring its sovereignty and freedom from colonization.\nGiuseppe Arimondis death at Adwa, as detailed in Giuseppe Arimondi.txt, highlights the significance of the battle, noting that he died in combat at Adwa, and was posthumously awarded the Gold Medal of Military Valor. However, the core outcome of the battle securing Ethiopias independence is explicitly stated across multiple documents.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Battle of Adwa",
+        "Giuseppe Arimondi"
+      ],
+      "pred_titles": [
+        "Battle of Adwa",
+        "Ephigenia of Ethiopia",
+        "First Italo-Ethiopian War",
+        "Giuseppe Arimondi",
+        "Second Battle of Agordat"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.00900900900900901,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0036133694670280043,
+      "rouge_l": 0.00900900900900901,
+      "faithfulness": 0.751937984496124,
+      "confidence_score": 0.7,
+      "latency_ms": 27828.60169999185
+    },
+    {
+      "id": "5a760ab65542994ccc918697",
+      "question": "Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?",
+      "gold_answer": "Nelson Rockefeller",
+      "predicted_answer": "According to the provided documents, Alfred Balk served as secretary of New York Governor Nelson Rockefellers Committee on the Employment of Minority Groups in the News Media.\nThe document Alfred Balk.txt states: During a career-long emphasis on media improvement, he served as secretary of New York Governor Nelson Rockefellers Committee on the Employment of Minority Groups in the News Media.\nThe document Gore-Chernomyrdin Commission.txt details the Gore-Chernomyrdin Commission, co-chaired by Al Gore, the United States Vice President, and Victor Chernomyrdin, the Russian Prime Minister. However, this commission was focused on broader U.S.-Russian economic and technological cooperation, not Balks specific role.\nThe document Nelson Rockefeller.txt describes Nelson Rockefellers role as the 41st Vice President of the United States and Governor of New York. It does not provide information about Balks service under Rockefeller.\nThe document Executive Order 10925.txt discusses the establishment of the Presidents Committee on Equal Employment Opportunity (PCEEO) chaired by Vice President Lyndon Johnson, and Arthur Goldberg as Secretary of Labor. This document does not relate to Balks position.\nTherefore, based on the available documents, Alfred Balk served as secretary under Nelson Rockefeller.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Alfred Balk",
+        "Nelson Rockefeller"
+      ],
+      "pred_titles": [
+        "Alfred Balk",
+        "Cynthia Hogan",
+        "Gerald Ford",
+        "Gordon Johndroe",
+        "Nelson Rockefeller"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.02380952380952381,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.00959232613908873,
+      "rouge_l": 0.02380952380952381,
+      "faithfulness": 0.7282608695652174,
+      "confidence_score": 0.7,
+      "latency_ms": 26050.110899988795
+    },
+    {
+      "id": "5a7d54165542995f4f402256",
+      "question": "A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",
+      "gold_answer": "Yellowcraig",
+      "predicted_answer": "According to the provided documents, a medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of the Firth of Forth.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Dirleton Castle",
+        "Yellowcraigs"
+      ],
+      "pred_titles": [
+        "Dirleton Castle",
+        "Dirleton Kirk",
+        "Lothian and Borders",
+        "Scottish Borders",
+        "Yellowcraigs"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.7777777777777778,
+      "confidence_score": 0.7,
+      "latency_ms": 23251.60209997557
+    },
+    {
+      "id": "5ab859a955429934fafe6d7b",
+      "question": "Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?",
+      "gold_answer": "Phil Spector",
+      "predicted_answer": "The provided documents do not contain enough explicit evidence to answer this question reliably. Please ask a question that more closely matches the extracted document content or provide a clearer source file.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Back to Mono (1958\u20131969)",
+        "To Know Him Is to Love Him"
+      ],
+      "pred_titles": [
+        "Back to Mono (1958\u20131969)",
+        "Led Zeppelin Boxed Set 2",
+        "Nashville Rebel (box set)",
+        "The Doors: Vinyl Box Set",
+        "The Doors_ Vinyl Box Set",
+        "To Know Him Is to Love Him"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.25925925925925924,
+      "confidence_score": 0.7,
+      "latency_ms": 4338.783399987733
+    },
+    {
+      "id": "5add61d65542995b365fab21",
+      "question": "What type of forum did a former Soviet statesman initiate?",
+      "gold_answer": "Organizations could come together to address global issues",
+      "predicted_answer": "According to the World Summit of Nobel Peace Laureates.txt, Mikhail Gorbachev initiated the World Summit of Nobel Peace Laureates.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "Mikhail Gorbachev",
+        "World Summit of Nobel Peace Laureates"
+      ],
+      "pred_titles": [
+        "Anastas Mikoyan",
+        "Andrei Kirilenko (politician)",
+        "Mikhail Gorbachev",
+        "Mikhail Suslov",
+        "Nikolai Podgorny"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.07999999999999999,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.019801980198019802,
+      "rouge_l": 0.07999999999999999,
+      "faithfulness": 0.8333333333333334,
+      "confidence_score": 0.7,
+      "latency_ms": 22852.26280000643
+    },
+    {
+      "id": "5a8e068b5542995085b37384",
+      "question": "Are Ferocactus and Silene both types of plant?",
+      "gold_answer": "yes",
+      "predicted_answer": "The provided documents do not contain information about whether Ferocactus and Silene are both types of plant.",
+      "q_type": "comparison",
+      "gold_titles": [
+        "Ferocactus",
+        "Silene"
+      ],
+      "pred_titles": [
+        "Ferocactus",
+        "Silene",
+        "Silene antirrhina",
+        "Silene conoidea",
+        "Silene menziesii"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.0,
+      "sp_precision": 0.4,
+      "sp_recall": 1.0,
+      "sp_f1": 0.5714285714285715,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.0,
+      "rouge_l": 0.0,
+      "faithfulness": 0.625,
+      "confidence_score": 0.7,
+      "latency_ms": 23935.921500000404
+    },
+    {
+      "id": "5abbf698554299114383a0b5",
+      "question": "Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?",
+      "gold_answer": "English Electric Canberra",
+      "predicted_answer": "According to the provided documents, the English Electric Canberra was a British first-generation jet-powered medium bomber. The document English Electric Canberra.txt states that The English Electric Canberra is a British first-generation jet-powered medium bomber that was manufactured during the 1950s. It was developed in response to a 1944 Air Ministry requirement for a successor to the de Havilland Mosquito.\nNo. 2 Squadron RAAF, as described in No. 2 Squadron RAAF.txt, operated English Electric Canberra jets during the South West Pacific theatre of World War II. This squadron saw action as a bomber unit in the South West Pacific theatreequipped with English Electric Canberra jets.\nThe document Edwin A. Doss.txt provides additional context regarding the South West Pacific Theatre, noting that Doss logged more than 4,500 flying hours, and accrued 280 combat missions during his leadership in the South West Pacific Theatre. However, it does not specify which aircraft he flew during that time.\nThe Tupolev Tu-12 and the Savoia-Marchetti SM.79 are not relevant to this question, as they were developed in the Soviet Union and Italy, respectively, and were not used in the South West Pacific theatre. The document Tupolev Tu-12.txt describes the Tu-12 as an experimental Soviet jet-powered medium bomber developed from the successful piston-engined Tupolev Tu-2 bomber, and Savoia-Marchetti SM.79.txt details the SM.79s use in the Mediterranean theatre.\nThe documents South West Pacific theatre of World War II.txt and South West Pacific Area (command).txt provide background information on the theatre itself, but do not directly address the specific aircraft used within it. No. 12 Squadron RAAF, as described in No. 12 Squadron RAAF.txt, operated in the South West Pacific theatre, but the document does not specify the type of aircraft they used. The Coastwatchers, as described in Coastwatchers.txt, were also operating within the South West Pacific theatre.",
+      "q_type": "bridge",
+      "gold_titles": [
+        "English Electric Canberra",
+        "No. 2 Squadron RAAF"
+      ],
+      "pred_titles": [
+        "English Electric Canberra",
+        "Savoia-Marchetti SM.79",
+        "South West Pacific Area (command)",
+        "South West Pacific theatre of World War II",
+        "Tupolev Tu-12"
+      ],
+      "ans_em": 0.0,
+      "ans_f1": 0.02247191011235955,
+      "sp_precision": 0.2,
+      "sp_recall": 0.5,
+      "sp_f1": 0.28571428571428575,
+      "sp_em": 0.0,
+      "joint_em": 0.0,
+      "joint_f1": 0.004524886877828055,
+      "rouge_l": 0.02247191011235955,
+      "faithfulness": 0.6842105263157895,
+      "confidence_score": 0.7,
+      "latency_ms": 33495.56459998712
+    }
+  ]
+}

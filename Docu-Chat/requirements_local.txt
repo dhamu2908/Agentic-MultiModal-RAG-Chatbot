@@ -1,0 +1,36 @@
+# DocuChat Backend Dependencies
+# Core Framework
+fastapi==0.110.1
+uvicorn==0.25.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.9
+aiofiles>=24.1.0
+
+# Database
+motor==3.3.1
+pymongo==4.5.0
+
+# Authentication
+pydantic>=2.6.4
+email-validator>=2.2.0
+bcrypt==4.1.3
+pyjwt>=2.10.1
+python-jose>=3.3.0
+passlib>=1.7.4
+cryptography>=42.0.8
+
+# PDF Processing
+PyMuPDF>=1.24.0
+pdfplumber>=0.11.0
+pillow>=10.0.0
+pytesseract>=0.3.13
+
+# RAG & Embeddings
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# HTTP Client (for Ollama)
+httpx>=0.27.0
+
+# Utilities
+requests>=2.31.0

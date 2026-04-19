@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs and temporary files
+logs/
+tmp_smoke/
+*.log
+*.tmp
+
+# Local data and caches
+data/
+cache/
+logs/
+tmp_smoke/
+
+# Docu-Chat runtime data
+Docu-Chat/backend/.env
+Docu-Chat/backend/uploads/
+Docu-Chat/backend/chroma_db/
+Docu-Chat/frontend/.env
+
+# Generated reports and artifacts
+*.pdf
+*.sqlite3
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Build artifacts
+build/
+dist/
+
+# Large generated outputs (keep if you want them versioned)
